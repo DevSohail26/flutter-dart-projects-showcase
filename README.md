@@ -133,3 +133,8 @@ Then the remaining projects above, in order of learning value.
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
 - Location: Sargodha, Punjab, Pakistan
+## Related repositories
+
+- [Computer Science Teacher Repository](https://github.com/DevSohail26/computer-science-teacher-repository) — school ICT/CS policies, curriculum maps, lesson templates and open-access student books
+- [Computer Science Teaching Resources](https://github.com/DevSohail26/computer-science-teaching-resources)
+- Medium: https://medium.com/@msohailabbaskalyar
