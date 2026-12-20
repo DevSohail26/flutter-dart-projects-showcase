@@ -67,14 +67,14 @@ Technologies I am learning and plan to use across these projects — listed as l
 - **Difficulty:** Easy–Medium
 - **Why it impresses:** Directly useful to my own students; clean charts and reminders.
 
-### 7. Job Application Tracker — Status: Planned
+### 7. [Job Application Tracker](https://github.com/DevSohail26/job-application-tracker) — Status: Code available
 - **Problem:** Job seekers lose track of applications, deadlines and interview preparation.
 - **Key features:** Application list with status, deadline reminders, interview prep notes.
 - **Tech to use/learn:** Riverpod, GoRouter, Drift, Material 3.
 - **Difficulty:** Easy–Medium
 - **Why it impresses:** A polished CRUD app with filters — a perfect first portfolio piece.
 
-### 8. Expense & Bill Tracker — Status: Planned
+### 8. [Expense & Bill Tracker](https://github.com/DevSohail26/expense-bill-tracker) — Status: Code available
 - **Problem:** Households juggle electricity/gas bills and monthly budgets without a clear record.
 - **Key features:** Bill due-date reminders, expense categories, budget charts, Urdu/English interface.
 - **Tech to use/learn:** Charts, localisation (Urdu/English), Drift, notifications.
