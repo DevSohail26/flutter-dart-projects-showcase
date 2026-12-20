@@ -4,7 +4,7 @@ I am a Computer Science Teacher & Lab In-Charge, a Flutter/Dart developer, and a
 
 This repository is my **project roadmap**: apps designed for real users in Pakistan — schools, small businesses and students. I will build them step by step with vibe coding (AI-assisted development) combined with manual testing of every flow.
 
-> **Honest status note:** The projects below are planned ideas, not completed products. Each project is labelled Planned / In Progress / Completed, and the label will only change when real, working code exists in its own repository with screenshots and a README.
+> **Honest status note:** Five projects below now have code available in their own linked repositories (unpublished portfolio projects, not completed products); the remaining projects are planned ideas. Each project is labelled Planned / Code available, and the label only changes when real code exists in its own repository with a README.
 
 ## Latest Flutter technology notes (learning targets)
 
@@ -25,21 +25,21 @@ Technologies I am learning and plan to use across these projects — listed as l
 
 ## Flagship projects (12)
 
-### 1. School Lab Manager — Status: Planned
+### 1. [School Lab Manager](https://github.com/DevSohail26/school-lab-manager) — Status: Code available
 - **Problem:** School computer labs track inventory, issued items and faults on paper registers.
 - **Key features:** Lab inventory, issue/return records, fault reporting, lab timetable.
 - **Tech to use/learn:** Material 3, Riverpod, Drift (offline-first), GoRouter.
 - **Difficulty:** Medium
 - **Why it impresses:** A real daily problem from my own lab in-charge role; shows offline-first design customers actually need.
 
-### 2. Smart Attendance QR — Status: Planned
+### 2. [Smart Attendance QR](https://github.com/DevSohail26/smart-attendance-qr) — Status: Code available
 - **Problem:** Manual attendance wastes class time and reports are hard to compile.
 - **Key features:** QR-code attendance, offline sync when internet returns, attendance reports for teachers.
 - **Tech to use/learn:** Camera/QR scanning, Drift, Supabase or Firebase sync, charts.
 - **Difficulty:** Medium–Hard
 - **Why it impresses:** Offline sync is a developer-level skill; schools are a clear customer.
 
-### 3. Small Shop Order Manager — Status: Planned
+### 3. [Small Shop Order Manager](https://github.com/DevSohail26/small-shop-order-manager) — Status: Code available
 - **Problem:** Small shops in Pakistan take orders on WhatsApp and lose track of stock and payments.
 - **Key features:** WhatsApp order entry, stock tracking, simple billing and dues record.
 - **Tech to use/learn:** Material 3, Bloc, Drift, Urdu/English localisation.
