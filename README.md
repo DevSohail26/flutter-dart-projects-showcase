@@ -1,4 +1,4 @@
-# Flutter & Dart Projects Showcase — M Sohail Abbas Kalyar
+# Flutter & Dart Projects Showcase — Muhammad Sohail Abbas
 
 I am a Computer Science Teacher & Lab In-Charge, a Flutter/Dart developer, and an MS IT student researching quantum-safe cybersecurity at the University of Sargodha.
 
@@ -137,4 +137,4 @@ Then the remaining projects above, in order of learning value.
 
 - [Computer Science Teacher Repository](https://github.com/DevSohail26/computer-science-teacher-repository) — school ICT/CS policies, curriculum maps, lesson templates and open-access student books
 - [Computer Science Teaching Resources](https://github.com/DevSohail26/computer-science-teaching-resources)
-- Medium: https://medium.com/@msohailabbaskalyar
+- Medium: https://medium.com/@sohailabbaskalyar
